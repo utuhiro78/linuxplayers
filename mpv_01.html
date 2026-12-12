@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <meta name="dcterms.date" content="2026-10-09" />
+  <meta name="dcterms.date" content="2026-12-12" />
   <title>mpv の設定</title>
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="github.css" />
@@ -12,7 +12,7 @@
 <body>
 <header id="title-block-header">
 <h1 class="title">mpv の設定</h1>
-<p class="date">2026-10-09</p>
+<p class="date">2026-12-12</p>
 </header>
 <nav id="TOC" role="doc-toc">
 <ul>
@@ -803,7 +803,7 @@ python mpv_shader_benchmark.py 12393381_3840_2160_60fps_downscaled.mp4</code></p
 <h2
 id="シングル曲のピーク音量を-0-db-に揃えるノーマライズ">シングル曲のピーク音量を
 0 dB に揃える（ノーマライズ）</h2>
-<p>6分以内のファイルであれば自動的にノーマライズする。元のファイルは一切変更しない。<br />
+<p>8分以内のファイルであれば自動的にノーマライズする。元のファイルは一切変更しない。<br />
 <a
 href="https://github.com/utuhiro78/linuxplayers/blob/main/images/mpv/normalize-short-tracks.lua">normalize-short-tracks.lua</a></p>
 <pre><code>wget https://raw.githubusercontent.com/utuhiro78/linuxplayers/refs/heads/main/images/mpv/normalize-short-tracks.lua
@@ -812,7 +812,7 @@ mv normalize-short-tracks.lua ~/.config/mpv/scripts/</code></pre>
 <p>事前にファイルのピーク音量を検出し、そこが 0 dB になるよう <a
 href="https://mpv.io/manual/stable/#options-volume-gain">volume-gain</a>
 を調整してから再生する。<br />
-ピーク音量の検出には時間がかかるので、実行するのは6分以内のファイルのみ。6分あればほとんどのシングル曲をカバーできる。<br />
+ピーク音量の検出には時間がかかるので、実行するのは8分以内のファイルのみ。8分あればほとんどのシングル曲をカバーできる。<br />
 ノーマライズの結果は画面左上に表示される。</p>
 <p><a href="index.html">HOME</a></p>
 </body>

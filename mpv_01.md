@@ -1,6 +1,6 @@
 ---
 title: mpv の設定
-date: 2026-10-09
+date: 2026-12-12
 ---
 
 ## mpv の特徴
@@ -608,7 +608,7 @@ GPU | 内蔵GPU
 
 ## シングル曲のピーク音量を 0 dB に揃える（ノーマライズ）
 
-6分以内のファイルであれば自動的にノーマライズする。元のファイルは一切変更しない。
+8分以内のファイルであれば自動的にノーマライズする。元のファイルは一切変更しない。
 [normalize-short-tracks.lua](https://github.com/utuhiro78/linuxplayers/blob/main/images/mpv/normalize-short-tracks.lua)
 
 ```
@@ -618,7 +618,7 @@ mv normalize-short-tracks.lua ~/.config/mpv/scripts/
 ```
 
 事前にファイルのピーク音量を検出し、そこが 0 dB になるよう [volume-gain](https://mpv.io/manual/stable/#options-volume-gain) を調整してから再生する。
-ピーク音量の検出には時間がかかるので、実行するのは6分以内のファイルのみ。6分あればほとんどのシングル曲をカバーできる。
+ピーク音量の検出には時間がかかるので、実行するのは8分以内のファイルのみ。8分あればほとんどのシングル曲をカバーできる。
 ノーマライズの結果は画面左上に表示される。
 
 [HOME](index.html)
