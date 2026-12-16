@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <meta name="dcterms.date" content="2026-12-12" />
+  <meta name="dcterms.date" content="2026-12-16" />
   <title>mpv の設定</title>
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="github.css" />
@@ -12,7 +12,7 @@
 <body>
 <header id="title-block-header">
 <h1 class="title">mpv の設定</h1>
-<p class="date">2026-12-12</p>
+<p class="date">2026-12-16</p>
 </header>
 <nav id="TOC" role="doc-toc">
 <ul>
@@ -129,7 +129,11 @@ title=${filename}
 
 # プレイリストに動画タイトルではなくファイル名を表示
 # https://mpv.io/manual/stable/#options-osd-playlist-entry
-osd-playlist-entry=filename</code></pre>
+osd-playlist-entry=filename
+
+# ファイルをすべて再生したら mpv を終了
+# https://mpv.io/manual/stable/#options-idle
+idle=no</code></pre>
 <h3 id="input.conf-を設定">input.conf を設定</h3>
 <p>~/.config/mpv/input.conf
 を作成して、必要に応じてキー割り当てを変更。デフォルトは<a

@@ -1,6 +1,6 @@
 ---
 title: mpv の設定
-date: 2026-12-12
+date: 2026-12-16
 ---
 
 ## mpv の特徴
@@ -77,6 +77,10 @@ title=${filename}
 # プレイリストに動画タイトルではなくファイル名を表示
 # https://mpv.io/manual/stable/#options-osd-playlist-entry
 osd-playlist-entry=filename
+
+# ファイルをすべて再生したら mpv を終了
+# https://mpv.io/manual/stable/#options-idle
+idle=no
 ```
 
 ### input.conf を設定
