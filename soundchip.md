@@ -1,6 +1,6 @@
 ---
 title: サウンドチップのグレード
-date: 2026-03-11
+date: 2026-12-21
 ---
 
 ## SNR値による比較
@@ -32,7 +32,7 @@ ALC1150 | [115 dB](https://www.gigabyte-data.com/products/translate/4734/tmpl/?n
 Sound Blaster Z SE | [116 dB](https://jp.creative.com/p/sound-blaster/sound-blaster-z-se)
 - | -
 **120 - 129 dB** | 
-ALC1220 | [120 dB](https://gigabyte-data.com/microsites/145/data/audio.html)
+ALC1220 | [120 dB](https://www.gigabyte.com/th/mb/aorus/audio)
 SOUND BLASTER AUDIGY FX V2 | [120 dB](https://jp.creative.com/p/sound-blaster/sound-blaster-audigy-fx-v2) ([ALC1220](https://review.kakaku.com/review/K0001390356/ReviewCD=1575464/#ReviewRevision-1))
 SupremeFX S1220A | [120 dB](https://rog.asus.com/jp/motherboards/rog-strix/rog-strix-x570-e-gaming-model/spec)
 Xonar SE | [120 dB](https://prtimes.jp/main/html/rd/p/000000225.000017808.html) ([SupremeFX S1220A](https://prtimes.jp/main/html/rd/p/000000225.000017808.html))
